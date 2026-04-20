@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – DiziAds.in</title>
+  <meta name="description" content="Contact DiziAds.in — AI-powered digital marketing agency in Bengaluru. Call, email or fill out our form for a free consultation.">
+  <link rel="stylesheet" href="style.css">
+  <meta name="google-site-verification" content="Nx_6FKABxZPkBv1cGEHh6d_b3ohDtFQDSM0dhiDKvPY">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<header>
+  <a href="index.html" class="logo">dizi<span>ads</span>.in</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn-nav">Get Started →</a>
+  </nav>
+  <button class="hamburger" id="menuBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="blog.html">Blog</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn-nav" style="text-align:center;padding:10px 0;">Get Started →</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="page-header-orb a"></div>
+  <div class="page-header-orb b"></div>
+  <div class="container">
+    <div class="tag">GET IN TOUCH</div>
+    <h1 class="display mt8">Let's <span class="accent">Grow Together</span></h1>
+    <p class="sub" style="margin:16px auto 0">First consultation is 100% free. Fill in the form and we'll get back to you within 24 hours.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CONTACT SECTION -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start">
+
+      <!-- LEFT – Info -->
+      <div>
+        <div class="reveal">
+          <div class="tag">REACH US DIRECTLY</div>
+          <h2 class="sec-title mt8">We're <span class="accent">Here For You</span></h2>
+          <p class="sub mt16">Whether you're just starting out or ready to scale, our team in Bengaluru is ready to help you dominate your digital presence.</p>
+        </div>
+
+        <div class="cinfo-list mt32 reveal">
+          <div class="cinfo-item">
+            <div class="cinfo-icon">📞</div>
+            <div class="cinfo-text">
+              <span>CALL / WHATSAPP</span>
+              <strong><a href="tel:9392644634" style="color:var(--white);text-decoration:none">9392644634</a></strong>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">✉️</div>
+            <div class="cinfo-text">
+              <span>EMAIL US</span>
+              <strong><a href="mailto:yy301443@gmail.com" style="color:var(--white);text-decoration:none">yy301443@gmail.com</a></strong>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">📍</div>
+            <div class="cinfo-text">
+              <span>LOCATION</span>
+              <strong>Bengaluru, Karnataka, India</strong>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">🌐</div>
+            <div class="cinfo-text">
+              <span>WEBSITE</span>
+              <strong>diziads.in</strong>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">⏰</div>
+            <div class="cinfo-text">
+              <span>RESPONSE TIME</span>
+              <strong>Within 24 hours</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- WHY CONTACT -->
+        <div class="card reveal mt32" style="padding:28px 24px">
+          <h3 style="font-family:var(--font-head);font-size:.9rem;color:var(--cyan);margin-bottom:16px;letter-spacing:.1em">WHY GET IN TOUCH?</h3>
+          <ul class="checklist">
+            <li>Free strategy consultation — no obligation</li>
+            <li>Custom proposal tailored to your budget</li>
+            <li>Campaign goes live within 48 hours</li>
+            <li>Dedicated account manager assigned to you</li>
+            <li>Monthly reports and performance reviews</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT – Form -->
+      <div class="reveal right">
+        <div class="form-wrap">
+          <div class="form-title">Send Us a Message ✉️</div>
+          <form id="contactForm" action="https://formspree.io/f/xpqovjpe" method="POST">
+            <div class="form-row">
+              <div class="field">
+                <label>YOUR NAME *</label>
+                <input type="text" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="field">
+                <label>PHONE NUMBER *</label>
+                <input type="tel" name="phone" placeholder="+91 XXXXXXXXXX" required>
+              </div>
+            </div>
+            <div class="field">
+              <label>EMAIL ADDRESS *</label>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label>BUSINESS / COMPANY NAME</label>
+              <input type="text" name="business" placeholder="Your business name">
+            </div>
+            <div class="field">
+              <label>SERVICE INTERESTED IN</label>
+              <select name="service" id="serviceSelect">
+                <option value="">Select a service...</option>
+                <option value="ai-media">AI Media Marketing – ₹699</option>
+                <option value="youtube">YouTube Ads & Campaigns – ₹2,999/mo</option>
+                <option value="google">Google Ads – ₹7,999/mo</option>
+                <option value="facebook">Facebook Ads – ₹4,999/mo</option>
+                <option value="instagram">Instagram Ads – ₹3,999/mo</option>
+                <option value="combo">All Services Combined – ₹27,000</option>
+                <option value="seo">SEO & Lead Generation</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>MONTHLY MARKETING BUDGET</label>
+              <select name="budget">
+                <option value="">Select budget range...</option>
+                <option>Below ₹5,000</option>
+                <option>₹5,000 – ₹15,000</option>
+                <option>₹15,000 – ₹30,000</option>
+                <option>₹30,000 – ₹50,000</option>
+                <option>₹50,000+</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>MESSAGE / REQUIREMENTS</label>
+              <textarea name="message" placeholder="Tell us about your business and what you're looking to achieve..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">🚀 Send Message & Get Started</button>
+          </form>
+          <div id="formSuccess">
+            <div style="font-size:2.5rem;margin-bottom:12px">🎉</div>
+            <strong style="font-size:1.1rem;display:block;margin-bottom:8px">Message Sent Successfully!</strong>
+            <p style="color:var(--dim);font-size:.9rem;line-height:1.7">Thank you for reaching out! Our team will review your message and contact you within 24 hours.</p>
+            <p style="margin-top:12px;font-size:.9rem">📞 For urgent queries, call us directly at <strong>9392644634</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MAP / LOCATION STRIP -->
+<section class="section-sm" style="position:relative;z-index:1">
+  <div class="container">
+    <div class="t-center reveal">
+      <div class="tag">LOCATION</div>
+      <h2 class="sec-title mt8">Based in <span class="accent">Bengaluru</span>, Serving All of India</h2>
+      <p class="sub mt16">We work with clients across Bengaluru, Mumbai, Delhi, Hyderabad, Chennai, and nationwide.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:36px">
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px">
+        <div style="font-size:1.5rem;margin-bottom:8px">🏙️</div>
+        <strong style="font-size:.88rem">Bengaluru</strong>
+      </div>
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px">
+        <div style="font-size:1.5rem;margin-bottom:8px">🏙️</div>
+        <strong style="font-size:.88rem">Mumbai</strong>
+      </div>
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px">
+        <div style="font-size:1.5rem;margin-bottom:8px">🏙️</div>
+        <strong style="font-size:.88rem">Delhi NCR</strong>
+      </div>
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px">
+        <div style="font-size:1.5rem;margin-bottom:8px">🏙️</div>
+        <strong style="font-size:.88rem">Hyderabad</strong>
+      </div>
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px">
+        <div style="font-size:1.5rem;margin-bottom:8px">🏙️</div>
+        <strong style="font-size:.88rem">Chennai</strong>
+      </div>
+      <div class="card reveal t-center" style="min-width:130px;flex:1;max-width:160px;padding:20px 16px;border-color:rgba(0,229,255,.45)">
+        <div style="font-size:1.5rem;margin-bottom:8px">🇮🇳</div>
+        <strong style="font-size:.88rem;color:var(--cyan)">All India</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="font-size:1.4rem">dizi<span>ads</span>.in</a>
+        <p>AI-Powered Digital Growth for businesses across India. We handle your digital presence so you can focus on growth.</p>
+        <p style="margin-top:12px;font-size:.82rem;color:var(--cyan-dim)">📍 Bengaluru, India</p>
+      </div>
+      <div class="footer-col">
+        <h4>PAGES</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICES</h4>
+        <a href="services.html">AI Media Marketing</a>
+        <a href="services.html">Google Ads</a>
+        <a href="services.html">Facebook Ads</a>
+        <a href="services.html">Instagram Ads</a>
+        <a href="services.html">YouTube Ads</a>
+        <a href="services.html">SEO & Lead Gen</a>
+      </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <a href="tel:9392644634">📞 9392644634</a>
+        <a href="mailto:yy301443@gmail.com">✉️ yy301443@gmail.com</a>
+        <a href="contact.html">📍 Bengaluru, India</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 DiziAds.in — All rights reserved.</p>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
